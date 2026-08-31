@@ -1,0 +1,25 @@
+.responsive-text {
+    display: none;
+  }
+  
+  @media (max-width: 400px) {
+    .default-text {
+      display: none;
+    }
+    .responsive-text {
+      display: inline;
+    }
+  }
+
+
+
+.bgpg{
+  background: url('./assets/pixelcut-export.jpeg');
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+  
+  
+  
